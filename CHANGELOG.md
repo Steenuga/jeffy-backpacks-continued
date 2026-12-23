@@ -1,6 +1,10 @@
 # Jeffy Backpacks Changelog
 Addon created by jeffyjamzhd, for use with Better Than Wolves CE.
 Special thanks to superdave for doing the branding art!
+## Version 0.3.2 (Continued)
+* Added complete Ukrainian localization (`uk_UA`): item names, tooltips, EMI descriptions, achievements, status effects and death messages.
+* Preserved the BTW CE 3.1.1 compatibility fix and the original Jeffy Lib dependency.
+---
 ## Version 0.3.1+btw3.1.1.fix1 (Continued)
 * Fixed the critical inventory Mixin injection failure when entering a world on BTW CE 3.1.1.
 * Moved world pickup routing to the existing backpack pickup hook instead of obsolete injection points.
