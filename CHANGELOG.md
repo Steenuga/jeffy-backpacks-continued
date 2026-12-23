@@ -1,6 +1,12 @@
 # Jeffy Backpacks Changelog
 Addon created by jeffyjamzhd, for use with Better Than Wolves CE.
 Special thanks to superdave for doing the branding art!
+## Version 0.3.1+btw3.1.1.fix1 (Continued)
+* Fixed the critical inventory Mixin injection failure when entering a world on BTW CE 3.1.1.
+* Moved world pickup routing to the existing backpack pickup hook instead of obsolete injection points.
+* Preserved filtered and unfiltered backpack collection, including fallback when a filtered backpack is full.
+* Kept the original Jeffy Lib 0.1.1 dependency unchanged.
+---
 ## Version 0.3.1
 * Updated the mod to BTWCE 3.0
 * Refactored lunchbox icon registry, which are now placed within respective mod namespaces. Expected asset locations are logged on startup if no asset is present
